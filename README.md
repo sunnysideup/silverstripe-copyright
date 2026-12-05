@@ -8,13 +8,9 @@
 [![Monthly Downloads](https://poser.pugx.org/sunnysideup/copyright/d/monthly)](https://packagist.org/packages/sunnysideup/copyright)
 
 
-## Documentation
+## TL;DR
 
-
-
- * [Developer Docs](docs/en/INDEX.md)
- * [User Guide](docs/en/userguide.md)
- * [API Docs](http://docs.ssmods.com/sunnysideup/copyright/classes.xhtml)
+![helpfulrobot](https://helpfulrobot.io/sunnysideup/copyright/badge)
 
 
 ## Requirements
